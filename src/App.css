@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@tailwind utilities;
+
+body{
+   margin: 0;
+  padding: 0;
+}
+/* html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+} */
+header ul li{
+  @apply px-3;
+}
+.bg-primary{
+  background-color: #f8f9fc;
+  }
+.bg-secondary{
+  background-color: #ffffff;
+  color: black;
+  border-color:#022950 ;
+ 
+  
+}
+.mobile-nav {
+  @apply fixed top-10 left-0 bg-white w-full h-39 px-50 pt-2
+}
+
+.project-dec{
+  @apply absolute left-0 right-0 bottom-0 top-0 bg-white  opacity-0  duration-75  hover:opacity-25 
+}
+/* .divpad{
+  padding-left:580px ;
+} */
+/* .resban{
+  padding-left: 180px;
+  padding-top: 5px;
+} */
+.btn{
+   @apply bg-blue-950 px-5 py-3 text-white rounded-4xl hover:border-black border-2
+}
+html{
+  scroll-behavior: smooth;
+}
+ /* .mobile-nav  li{
+  @apply border-b-2 w-full h-full
+}  */
+
+
